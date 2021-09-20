@@ -77,13 +77,30 @@ Primary clients are all station metadata publishers to OSCAR/Surface as well as 
   - configuration management
 - Project control documents
   - Design documentation
-  - Test plan
+  - Execution plan
   - Operations and maintenance plan
 
 # Milestones and Timelines
 
 | Milestone  |Delivery Date |Description |
 |---|---|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
+|Design|YYYY-MM-DD|design documentataion|
+|Implementation|YYYY-MM-DD|tooling|
+|Testing|YYYY-MM-DD|testing/validation,execution plan|
+|Deployment|YYYY-MM-DD|operations and maintenance plan|
+|Documentation|YYYY-MM-DD|project documentation   |
+|Retrospection/closure|YYYY-MM-DD|project retrospection|
+
+# Resource Estimates
+
+|Role|Name(s)|Level of Effort|
+|---|---|---|
+|project leads|TBD|TBD|
+|implementation/tooling|TBD|TBD|
+|testing|TBD|TBD|
+|documenattion|TBD|TBD|
+
+
+
+# Project Control
+- Monthly project meetings
