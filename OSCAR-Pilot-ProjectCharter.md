@@ -54,11 +54,12 @@ Primary clients are all station metadata publishers to OSCAR/Surface as well as 
 
 # Stakeholders
 - ET-Metadata (TT-WIGOSMD/TT-WISMD): oversight and OSCAR/Surface user/developer support
+- ET-ACDM: representing managers of WMO GAW and related data archives
 - Wikimedia: tooling/integration into Wikimedia
 
 # Assumptions and Constraints
 ## Assumptions
-- existing OSCAR/Surface station API/harvest endpoint will be operational and available
+- existing [OSCAR/Surface station API/harvest endpoint (OAI-PMH)](https://oscar.wmo.int/oai/) will be operational and available
 - Wikimedia has the appropriate disk space/capacity and computing environment to perform/execute the integration
 - all code and workflow is documented and reproducible
 
