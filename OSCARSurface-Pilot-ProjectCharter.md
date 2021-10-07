@@ -59,7 +59,7 @@ Primary clients are all station metadata publishers to OSCAR/Surface as well as 
 
 # Assumptions and Constraints
 ## Assumptions
-- existing [OSCAR/Surface station API/harvest endpoint (OAI-PMH)](https://oscar.wmo.int/oai/) will be operational and available
+- existing [OSCAR/Surface station API](https://oscar.wmo.int/surface/rest/api) and [harvest endpoint (OAI-PMH)](https://oscar.wmo.int/oai/provider) will be operational and available
 - Wikimedia has the appropriate disk space/capacity and computing environment to perform/execute the integration
 - all code and workflow is documented and reproducible
 
